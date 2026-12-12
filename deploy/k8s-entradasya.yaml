@@ -1,0 +1,248 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-auth
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-auth
+  template:
+    metadata:
+      labels:
+        app: entradasya-auth
+    spec:
+      containers:
+        - name: auth
+          image: topicos2025/entradasya-auth:latest
+          ports:
+            - containerPort: 3001
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-auth
+spec:
+  selector:
+    app: entradasya-auth
+  ports:
+    - port: 3001
+      targetPort: 3001
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-events
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-events
+  template:
+    metadata:
+      labels:
+        app: entradasya-events
+    spec:
+      containers:
+        - name: events
+          image: topicos2025/entradasya-events:latest
+          ports:
+            - containerPort: 3002
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-events
+spec:
+  selector:
+    app: entradasya-events
+  ports:
+    - port: 3002
+      targetPort: 3002
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-payments
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-payments
+  template:
+    metadata:
+      labels:
+        app: entradasya-payments
+    spec:
+      containers:
+        - name: payments
+          image: topicos2025/entradasya-payments:latest
+          ports:
+            - containerPort: 3003
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-payments
+spec:
+  selector:
+    app: entradasya-payments
+  ports:
+    - port: 3003
+      targetPort: 3003
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-tickets
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-tickets
+  template:
+    metadata:
+      labels:
+        app: entradasya-tickets
+    spec:
+      containers:
+        - name: tickets
+          image: topicos2025/entradasya-tickets:latest
+          ports:
+            - containerPort: 3004
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-tickets
+spec:
+  selector:
+    app: entradasya-tickets
+  ports:
+    - port: 3004
+      targetPort: 3004
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-notifications
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-notifications
+  template:
+    metadata:
+      labels:
+        app: entradasya-notifications
+    spec:
+      containers:
+        - name: notifications
+          image: topicos2025/entradasya-notifications:latest
+          ports:
+            - containerPort: 3005
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-notifications
+spec:
+  selector:
+    app: entradasya-notifications
+  ports:
+    - port: 3005
+      targetPort: 3005
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-orders
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-orders
+  template:
+    metadata:
+      labels:
+        app: entradasya-orders
+    spec:
+      containers:
+        - name: orders
+          image: topicos2025/entradasya-orders:latest
+          ports:
+            - containerPort: 3006
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-orders
+spec:
+  selector:
+    app: entradasya-orders
+  ports:
+    - port: 3006
+      targetPort: 3006
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-checkin
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-checkin
+  template:
+    metadata:
+      labels:
+        app: entradasya-checkin
+    spec:
+      containers:
+        - name: checkin
+          image: topicos2025/entradasya-checkin:latest
+          ports:
+            - containerPort: 3007
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-checkin
+spec:
+  selector:
+    app: entradasya-checkin
+  ports:
+    - port: 3007
+      targetPort: 3007
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: entradasya-web
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: entradasya-web
+  template:
+    metadata:
+      labels:
+        app: entradasya-web
+    spec:
+      containers:
+        - name: web
+          image: topicos2025/entradasya-web:latest
+          ports:
+            - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: entradasya-web
+spec:
+  type: LoadBalancer
+  selector:
+    app: entradasya-web
+  ports:
+    - port: 80
+      targetPort: 80

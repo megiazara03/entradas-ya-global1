@@ -1,24 +1,24 @@
-[submodule "auth"]
-	path = auth
-	url = https://github.com/megiazara03/auth.git
-[submodule "checkin"]
-	path = checkin
-	url = https://github.com/megiazara03/checkin.git
-[submodule "events"]
-	path = events
-	url = https://github.com/megiazara03/events.git
-[submodule "notifications"]
-	path = notifications
-	url = https://github.com/megiazara03/notifications.git
-[submodule "orders"]
-	path = orders
-	url = https://github.com/megiazara03/orders.git
-[submodule "tickets"]
-	path = tickets
-	url = https://github.com/megiazara03/tickets.git
-[submodule "web"]
-	path = web
-	url = https://github.com/megiazara03/web.git
-[submodule "payments"]
-	path = payments
-	url = https://github.com/megiazara03/payments.git
+[submodule "auth1"]
+	path = auth1
+	url = https://github.com/megiazara03/auth1.git
+[submodule "checkin1"]
+	path = checkin1
+	url = https://github.com/megiazara03/checkin1.git
+[submodule "events1"]
+	path = events1
+	url = https://github.com/megiazara03/events1.git
+[submodule "notifications1"]
+	path = notifications1
+	url = https://github.com/megiazara03/notifications1.git
+[submodule "orders1"]
+	path = orders1
+	url = https://github.com/megiazara03/orders1.git
+[submodule "tickets1"]
+	path = tickets1
+	url = https://github.com/megiazara03/tickets1.git
+[submodule "web1"]
+	path = web1
+	url = https://github.com/megiazara03/web1.git
+[submodule "payments1"]
+	path = payments1
+	url = https://github.com/megiazara03/payments1.git
