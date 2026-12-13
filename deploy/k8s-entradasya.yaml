@@ -4,6 +4,8 @@ metadata:
   name: entradasya-auth
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-auth
@@ -36,6 +38,8 @@ metadata:
   name: entradasya-events
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-events
@@ -68,6 +72,8 @@ metadata:
   name: entradasya-payments
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-payments
@@ -100,6 +106,8 @@ metadata:
   name: entradasya-tickets
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-tickets
@@ -132,6 +140,8 @@ metadata:
   name: entradasya-notifications
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-notifications
@@ -164,6 +174,8 @@ metadata:
   name: entradasya-orders
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-orders
@@ -196,6 +208,8 @@ metadata:
   name: entradasya-checkin
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-checkin
@@ -228,6 +242,8 @@ metadata:
   name: entradasya-web
 spec:
   replicas: 1
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: entradasya-web
