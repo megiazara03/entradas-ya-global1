@@ -123,7 +123,7 @@ if ($Action -eq "Destroy") {
     exit 0
 }
 
-# 2. Create EKS Cluster (Free Tier t3.micro: max 4 pods per node)
+# 2. Create EKS Cluster (Free Tier t3.micro: max 4 pods per node) aqui se indica la cantida de NODOS
 Invoke-CheckedStep -StepLabel "[2/5] Creating EKS cluster" -FailureSummary "eksctl failed to create cluster '$ClusterName' in '$Region' (check if a cluster or CloudFormation stack already exists)." -ActionBlock {
     Write-Host "[2/5] Creating EKS cluster '$ClusterName' in '$Region' (t3.micro x 2)..." -ForegroundColor Cyan
     eksctl create cluster `

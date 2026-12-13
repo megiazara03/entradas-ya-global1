@@ -20,6 +20,9 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3001
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
 ---
 apiVersion: v1
 kind: Service
@@ -54,6 +57,9 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3002
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
 ---
 apiVersion: v1
 kind: Service
@@ -88,6 +94,9 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3003
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
 ---
 apiVersion: v1
 kind: Service
@@ -122,6 +131,9 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3004
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
 ---
 apiVersion: v1
 kind: Service
@@ -156,6 +168,9 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3005
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
 ---
 apiVersion: v1
 kind: Service
@@ -190,6 +205,18 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3006
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
+          env:
+            - name: EVENTS_URL
+              value: "http://entradasya-events:3002"
+            - name: PAYMENTS_URL
+              value: "http://entradasya-payments:3003"
+            - name: TICKETS_URL
+              value: "http://entradasya-tickets:3004"
+            - name: NOTIFICATIONS_URL
+              value: "http://entradasya-notifications:3005"
 ---
 apiVersion: v1
 kind: Service
@@ -224,6 +251,12 @@ spec:
           imagePullPolicy: Always
           ports:
             - containerPort: 3007
+          envFrom:
+            - secretRef:
+                name: entradasya-secrets
+          env:
+            - name: TICKETS_URL
+              value: "http://entradasya-tickets:3004"
 ---
 apiVersion: v1
 kind: Service
