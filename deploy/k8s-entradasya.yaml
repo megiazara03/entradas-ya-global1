@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: auth
-          image: topicos2025/entradasya-auth:latest
+          image: temos42932/entradasya-auth:latest
           ports:
             - containerPort: 3001
 ---
@@ -45,7 +45,7 @@ spec:
     spec:
       containers:
         - name: events
-          image: topicos2025/entradasya-events:latest
+          image: temos42932/entradasya-events:latest
           ports:
             - containerPort: 3002
 ---
@@ -76,7 +76,7 @@ spec:
     spec:
       containers:
         - name: payments
-          image: topicos2025/entradasya-payments:latest
+          image: temos42932/entradasya-payments:latest
           ports:
             - containerPort: 3003
 ---
@@ -107,7 +107,7 @@ spec:
     spec:
       containers:
         - name: tickets
-          image: topicos2025/entradasya-tickets:latest
+          image: temos42932/entradasya-tickets:latest
           ports:
             - containerPort: 3004
 ---
@@ -138,7 +138,7 @@ spec:
     spec:
       containers:
         - name: notifications
-          image: topicos2025/entradasya-notifications:latest
+          image: temos42932/entradasya-notifications:latest
           ports:
             - containerPort: 3005
 ---
@@ -169,7 +169,7 @@ spec:
     spec:
       containers:
         - name: orders
-          image: topicos2025/entradasya-orders:latest
+          image: temos42932/entradasya-orders:latest
           ports:
             - containerPort: 3006
 ---
@@ -200,7 +200,7 @@ spec:
     spec:
       containers:
         - name: checkin
-          image: topicos2025/entradasya-checkin:latest
+          image: temos42932/entradasya-checkin:latest
           ports:
             - containerPort: 3007
 ---
@@ -231,7 +231,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: topicos2025/entradasya-web:latest
+          image: temos42932/entradasya-web:latest
           ports:
             - containerPort: 80
 ---
