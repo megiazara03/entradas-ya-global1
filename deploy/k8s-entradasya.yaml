@@ -14,7 +14,8 @@ spec:
     spec:
       containers:
         - name: auth
-          image: temos42932/entradasya-auth:latest
+          image: __DOCKER_USER__/entradasya-auth:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3001
 ---
@@ -45,7 +46,8 @@ spec:
     spec:
       containers:
         - name: events
-          image: temos42932/entradasya-events:latest
+          image: __DOCKER_USER__/entradasya-events:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3002
 ---
@@ -76,7 +78,8 @@ spec:
     spec:
       containers:
         - name: payments
-          image: temos42932/entradasya-payments:latest
+          image: __DOCKER_USER__/entradasya-payments:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3003
 ---
@@ -107,7 +110,8 @@ spec:
     spec:
       containers:
         - name: tickets
-          image: temos42932/entradasya-tickets:latest
+          image: __DOCKER_USER__/entradasya-tickets:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3004
 ---
@@ -138,7 +142,8 @@ spec:
     spec:
       containers:
         - name: notifications
-          image: temos42932/entradasya-notifications:latest
+          image: __DOCKER_USER__/entradasya-notifications:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3005
 ---
@@ -169,7 +174,8 @@ spec:
     spec:
       containers:
         - name: orders
-          image: temos42932/entradasya-orders:latest
+          image: __DOCKER_USER__/entradasya-orders:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3006
 ---
@@ -200,7 +206,8 @@ spec:
     spec:
       containers:
         - name: checkin
-          image: temos42932/entradasya-checkin:latest
+          image: __DOCKER_USER__/entradasya-checkin:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3007
 ---
@@ -231,7 +238,8 @@ spec:
     spec:
       containers:
         - name: web
-          image: temos42932/entradasya-web:latest
+          image: __DOCKER_USER__/entradasya-web:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
 ---
